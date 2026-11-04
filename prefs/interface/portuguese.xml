@@ -1,0 +1,741 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ts language="pt_BR" name="Português (Brazilian Portuguese)" version="1.3" authors="">
+  <context name="EditWindow">
+    <string>
+      <source>Search and Edit</source>
+      <translation>Buscar e editar</translation>
+    </string>
+    <string>
+      <source>OK (Ctrl+Enter)</source>
+      <translation>OK (Ctrl+Enter)</translation>
+    </string>
+    <string>
+      <source>Original text</source>
+      <translation>Texto original</translation>
+    </string>
+    <string>
+      <source>Different original</source>
+      <translation>Original diferente</translation>
+    </string>
+    <string>
+      <source>Current translation</source>
+      <translation>Tradução atual</translation>
+    </string>
+    <string>
+      <source>Different translation</source>
+      <translation>Tradução diferente</translation>
+    </string>
+    <string>
+      <source>Cancel</source>
+      <translation>Cancelar</translation>
+    </string>
+    <string>
+      <source>Translate</source>
+      <translation>Traduzir</translation>
+    </string>
+    <string>
+      <source>Use this translation</source>
+      <translation>Usar esta tradução</translation>
+    </string>
+    <string>
+      <source>Loading...</source>
+      <translation>Carregando...</translation>
+    </string>
+    <string>
+      <source>Comment...</source>
+      <translation>Comentário...</translation>
+    </string>
+  </context>
+  <context name="ExportDialog">
+    <string>
+      <source>Export translate</source>
+      <translation>Exportar tradução</translation>
+    </string>
+    <string>
+      <source>Export</source>
+      <translation>Exportar</translation>
+    </string>
+    <string>
+      <source>Everything</source>
+      <translation>Tudo</translation>
+    </string>
+    <string>
+      <source>Everything but untranslated strings</source>
+      <translation>Tudo, exceto textos não traduzidos</translation>
+    </string>
+    <string>
+      <source>Only selected instance</source>
+      <translation>Somente a instância selecionada</translation>
+    </string>
+    <string>
+      <source>Each instance as a separate file</source>
+      <translation>Cada instância em um arquivo separado</translation>
+    </string>
+    <string>
+      <source>Each package as a separate file</source>
+      <translation>Cada pacote em um arquivo separado</translation>
+    </string>
+    <string>
+      <source>Exported records</source>
+      <translation>Registros exportados</translation>
+    </string>
+    <string>
+      <source>Cancel</source>
+      <translation>Cancelar</translation>
+    </string>
+  </context>
+  <context name="MainTableView">
+    <string>
+      <source>Original</source>
+      <translation>Original</translation>
+    </string>
+    <string>
+      <source>Translated</source>
+      <translation>Tradução</translation>
+    </string>
+    <string>
+      <source>LD</source>
+      <translation> </translation>
+    </string>
+    <string>
+      <source>Instance</source>
+      <translation>Instância</translation>
+    </string>
+    <string>
+      <source>Group</source>
+      <translation>Grupo</translation>
+    </string>
+    <string>
+      <source>Comment</source>
+      <translation>Comentário</translation>
+    </string>
+  </context>
+  <context name="MainWindow">
+    <string>
+      <source>File</source>
+      <translation>Arquivo</translation>
+    </string>
+    <string>
+      <source>Export translation</source>
+      <translation>Exportar tradução</translation>
+    </string>
+    <string>
+      <source>Translation</source>
+      <translation>Tradução</translation>
+    </string>
+    <string>
+      <source>View</source>
+      <translation>Exibir</translation>
+    </string>
+    <string>
+      <source>Options</source>
+      <translation>Opções</translation>
+    </string>
+    <string>
+      <source>Group</source>
+      <translation>Grupo</translation>
+    </string>
+    <string>
+      <source>Help</source>
+      <translation>Ajuda</translation>
+    </string>
+    <string>
+      <source>Save as...</source>
+      <translation>Salvar como...</translation>
+    </string>
+    <string>
+      <source>Close</source>
+      <translation>Fechar</translation>
+    </string>
+    <string>
+      <source>Save</source>
+      <translation>Salvar</translation>
+    </string>
+    <string>
+      <source>Save dictionary</source>
+      <translation>Salvar dicionário</translation>
+    </string>
+    <string>
+      <source>Search and replace...</source>
+      <translation>Buscar e substituir...</translation>
+    </string>
+    <string>
+      <source>Validate all translations</source>
+      <translation>Validar todas as traduções</translation>
+    </string>
+    <string>
+      <source>Reset all translations</source>
+      <translation>Redefinir todas as traduções</translation>
+    </string>
+    <string>
+      <source>Exit</source>
+      <translation>Sair</translation>
+    </string>
+    <string>
+      <source>Undo</source>
+      <translation>Desfazer</translation>
+    </string>
+    <string>
+      <source>About Qt...</source>
+      <translation>Sobre o Qt...</translation>
+    </string>
+    <string>
+      <source>Options...</source>
+      <translation>Opções...</translation>
+    </string>
+    <string>
+      <source>To XML...</source>
+      <translation>Para XML...</translation>
+    </string>
+    <string>
+      <source>Translate from dictionaries</source>
+      <translation>Traduzir a partir dos dicionários</translation>
+    </string>
+    <string>
+      <source>Finalize package</source>
+      <translation>Finalizar pacote</translation>
+    </string>
+    <string>
+      <source>Finalize package as...</source>
+      <translation>Finalizar pacote como...</translation>
+    </string>
+    <string>
+      <source>To XML (Deaderpool's STBL editor)...</source>
+      <translation>Para XML (editor STBL do Deaderpool)...</translation>
+    </string>
+    <string>
+      <source>Use original group</source>
+      <translation>Usar o grupo original</translation>
+    </string>
+    <string>
+      <source>Use high-bit</source>
+      <translation>Usar bit mais significativo</translation>
+    </string>
+    <string>
+      <source>To STBL...</source>
+      <translation>Para STBL...</translation>
+    </string>
+    <string>
+      <source>Use low-bit</source>
+      <translation>Usar bit menos significativo</translation>
+    </string>
+    <string>
+      <source>Edit String</source>
+      <translation>Editar texto</translation>
+    </string>
+    <string>
+      <source>Validate as [translated]</source>
+      <translation>Validar como [traduzido]</translation>
+    </string>
+    <string>
+      <source>Validate as [work in progress]</source>
+      <translation>Validar como [em andamento]</translation>
+    </string>
+    <string>
+      <source>Cancel translation</source>
+      <translation>Cancelar tradução</translation>
+    </string>
+    <string>
+      <source>Copy</source>
+      <translation>Copiar</translation>
+    </string>
+    <string>
+      <source>Paste</source>
+      <translation>Colar</translation>
+    </string>
+    <string>
+      <source>Load file...</source>
+      <translation>Abrir arquivo...</translation>
+    </string>
+    <string>
+      <source>Add file...</source>
+      <translation>Adicionar arquivo...</translation>
+    </string>
+    <string>
+      <source>Import translation...</source>
+      <translation>Importar tradução...</translation>
+    </string>
+    <string>
+      <source>Remove record</source>
+      <translation>Remover registro</translation>
+    </string>
+    <string>
+      <source>Save bundle...</source>
+      <translation>Salvar conjunto...</translation>
+    </string>
+    <string>
+      <source>Load bundle...</source>
+      <translation>Abrir conjunto...</translation>
+    </string>
+    <string>
+      <source>Numeration</source>
+      <translation>Numeração</translation>
+    </string>
+    <string>
+      <source>Standart</source>
+      <translation>Padrão</translation>
+    </string>
+    <string>
+      <source>From the source file</source>
+      <translation>Do arquivo de origem</translation>
+    </string>
+    <string>
+      <source>XML format</source>
+      <translation>Formato XML</translation>
+    </string>
+    <string>
+      <source>XML format (Deaderpool's STBL editor)</source>
+      <translation>Formato XML (editor STBL do Deaderpool)</translation>
+    </string>
+    <string>
+      <source>Batch translate...</source>
+      <translation>Tradução em lote...</translation>
+    </string>
+    <string>
+      <source>Translate</source>
+      <translation>Traduzir</translation>
+    </string>
+    <string>
+      <source>Color visualization</source>
+      <translation>Visualização por cores</translation>
+    </string>
+  </context>
+  <context name="Messages">
+    <string>
+      <source>Save dictionary for modified packages?</source>
+      <translation>Salvar o dicionário dos pacotes modificados?</translation>
+    </string>
+    <string>
+      <source>Are you sure you want to delete the selected records?</source>
+      <translation>Tem certeza de que deseja excluir os registros selecionados?</translation>
+    </string>
+    <string>
+      <source>Not found text records in this file!</source>
+      <translation>Nenhum registro de texto encontrado neste arquivo!</translation>
+    </string>
+    <string>
+      <source>Not found text records in this files!</source>
+      <translation>Nenhum registro de texto encontrado nestes arquivos!</translation>
+    </string>
+    <string>
+      <source>Not found text records in following files:</source>
+      <translation>Nenhum registro de texto encontrado nos seguintes arquivos:</translation>
+    </string>
+  </context>
+  <context name="Errors">
+    <string>
+      <source>Language code not found!</source>
+      <translation>Código de idioma não encontrado!</translation>
+    </string>
+    <string>
+      <source>Translation failed with error code: {}</source>
+      <translation>Falha na tradução. Código de erro: {}</translation>
+    </string>
+    <string>
+      <source>Invalid API key.</source>
+      <translation>Chave de API inválida.</translation>
+    </string>
+    <string>
+      <source>Your quota has exceeded!</source>
+      <translation>Sua cota foi excedida!</translation>
+    </string>
+    <string>
+      <source>There was a temporary problem with the DeepL Service.</source>
+      <translation>Houve um problema temporário no serviço DeepL.</translation>
+    </string>
+    <string>
+      <source>Too many requests (429). Wait a few minutes or choose another translator.</source>
+      <translation>Muitas requisições (429). Aguarde alguns minutos ou escolha outro tradutor.</translation>
+    </string>
+    <string>
+      <source>Unexpected response from the translation service.</source>
+      <translation>Resposta inesperada do serviço de tradução.</translation>
+    </string>
+  </context>
+  <context name="OptionsDialog">
+    <string>
+      <source>NOT FOUND</source>
+      <translation>NÃO ENCONTRADO</translation>
+    </string>
+    <string>
+      <source>{} not exist</source>
+      <translation>{} não existe</translation>
+    </string>
+    <string>
+      <source>FOUND</source>
+      <translation>ENCONTRADO</translation>
+    </string>
+    <string>
+      <source>BASE GAME</source>
+      <translation>JOGO BASE</translation>
+    </string>
+    <string>
+      <source>Expansion packs</source>
+      <translation>Pacotes de expansão</translation>
+    </string>
+    <string>
+      <source>Game packs</source>
+      <translation>Pacotes de jogo</translation>
+    </string>
+    <string>
+      <source>Stuff packs</source>
+      <translation>Pacotes de coisas</translation>
+    </string>
+    <string>
+      <source>Options and dictionaries</source>
+      <translation>Opções e dicionários</translation>
+    </string>
+    <string>
+      <source>Build dictionaries</source>
+      <translation>Criar dicionários</translation>
+    </string>
+    <string>
+      <source>Languages</source>
+      <translation>Idiomas</translation>
+    </string>
+    <string>
+      <source>Source</source>
+      <translation>Origem</translation>
+    </string>
+    <string>
+      <source>Destination</source>
+      <translation>Destino</translation>
+    </string>
+    <string>
+      <source>Game path</source>
+      <translation>Pasta do jogo</translation>
+    </string>
+    <string>
+      <source>...</source>
+      <translation>...</translation>
+    </string>
+    <string>
+      <source>Create backup package before finalization</source>
+      <translation>Criar um pacote de backup antes de finalizar</translation>
+    </string>
+    <string>
+      <source>Saving translation without conflicts (experemental)</source>
+      <translation>Salvar a tradução sem conflitos (experimental)</translation>
+    </string>
+    <string>
+      <source>Interface</source>
+      <translation>Interface</translation>
+    </string>
+    <string>
+      <source>Do not use automatic translation from other dictionaries</source>
+      <translation>Não usar tradução automática de outros dicionários</translation>
+    </string>
+    <string>
+      <source>General</source>
+      <translation>Geral</translation>
+    </string>
+    <string>
+      <source>Dictionaries</source>
+      <translation>Dicionários</translation>
+    </string>
+    <string>
+      <source>DeepL API key</source>
+      <translation>Chave de API do DeepL</translation>
+    </string>
+    <string>
+      <source>Language</source>
+      <translation>Idioma</translation>
+    </string>
+    <string>
+      <source>Theme</source>
+      <translation>Tema</translation>
+    </string>
+    <string>
+      <source>Light</source>
+      <translation>Claro</translation>
+    </string>
+    <string>
+      <source>Dark</source>
+      <translation>Escuro</translation>
+    </string>
+    <string>
+      <source>The application needs to be restarted</source>
+      <translation>É necessário reiniciar o aplicativo</translation>
+    </string>
+    <string>
+      <source>The translation version differs from the application version, so the interface may not be fully translated</source>
+      <translation>A versão da tradução é diferente da versão do aplicativo, então a interface pode não estar totalmente traduzida</translation>
+    </string>
+    <string>
+      <source>Translators</source>
+      <translation>Tradutores</translation>
+    </string>
+    <string>
+      <source>AI translators appear in the translator list once an API key is set. Leave the model empty to use the default. Keys are stored only on this computer.</source>
+      <translation>Os tradutores de IA aparecem na lista de tradutores assim que uma chave de API for informada. Deixe o modelo vazio para usar o padrão. As chaves ficam salvas somente neste computador.</translation>
+    </string>
+    <string>
+      <source>OpenAI / compatible (ChatGPT, DeepSeek, Grok, Ollama...)</source>
+      <translation>OpenAI / compatíveis (ChatGPT, DeepSeek, Grok, Ollama...)</translation>
+    </string>
+    <string>
+      <source>API key</source>
+      <translation>Chave de API</translation>
+    </string>
+    <string>
+      <source>Model</source>
+      <translation>Modelo</translation>
+    </string>
+    <string>
+      <source>Server URL</source>
+      <translation>URL do servidor</translation>
+    </string>
+  </context>
+  <context name="ReplaceDialog">
+    <string>
+      <source>Search and replace</source>
+      <translation>Buscar e substituir</translation>
+    </string>
+    <string>
+      <source>Case sensitive</source>
+      <translation>Diferenciar maiúsculas de minúsculas</translation>
+    </string>
+    <string>
+      <source>Search</source>
+      <translation>Buscar</translation>
+    </string>
+    <string>
+      <source>Replace</source>
+      <translation>Substituir</translation>
+    </string>
+    <string>
+      <source>Search and replace in:</source>
+      <translation>Buscar e substituir em:</translation>
+    </string>
+    <string>
+      <source>All strings</source>
+      <translation>Todos os textos</translation>
+    </string>
+    <string>
+      <source>Not validated strings</source>
+      <translation>Textos não validados</translation>
+    </string>
+    <string>
+      <source>Cancel</source>
+      <translation>Cancelar</translation>
+    </string>
+    <string>
+      <source>OK</source>
+      <translation>OK</translation>
+    </string>
+  </context>
+  <context name="System">
+    <string>
+      <source>Saving package {}...</source>
+      <translation>Salvando o pacote {}...</translation>
+    </string>
+    <string>
+      <source>Loading dictionaries...</source>
+      <translation>Carregando dicionários...</translation>
+    </string>
+    <string>
+      <source>Build dictionaries...</source>
+      <translation>Criando dicionários...</translation>
+    </string>
+    <string>
+      <source>Exporting translate...</source>
+      <translation>Exportando tradução...</translation>
+    </string>
+    <string>
+      <source>Importing translate...</source>
+      <translation>Importando tradução...</translation>
+    </string>
+    <string>
+      <source>All files</source>
+      <translation>Todos os arquivos</translation>
+    </string>
+    <string>
+      <source>Packages</source>
+      <translation>Pacotes</translation>
+    </string>
+    <string>
+      <source>STBL files</source>
+      <translation>Arquivos STBL</translation>
+    </string>
+    <string>
+      <source>XML files</source>
+      <translation>Arquivos XML</translation>
+    </string>
+    <string>
+      <source>Opening file {}...</source>
+      <translation>Abrindo o arquivo {}...</translation>
+    </string>
+    <string>
+      <source>Opening files...</source>
+      <translation>Abrindo arquivos...</translation>
+    </string>
+    <string>
+      <source>Opening file...</source>
+      <translation>Abrindo arquivo...</translation>
+    </string>
+    <string>
+      <source>Translating...</source>
+      <translation>Traduzindo...</translation>
+    </string>
+    <string>
+      <source>Stopping translate, waiting for the finish of the threads...</source>
+      <translation>Interrompendo a tradução, aguardando o término das threads...</translation>
+    </string>
+  </context>
+  <context name="ToolBar">
+    <string>
+      <source>-- All files --</source>
+      <translation>-- Todos os arquivos --</translation>
+    </string>
+    <string>
+      <source>Search in translation</source>
+      <translation>Buscar na tradução</translation>
+    </string>
+    <string>
+      <source>Search in ID</source>
+      <translation>Buscar no ID</translation>
+    </string>
+    <string>
+      <source>Search in original</source>
+      <translation>Buscar no original</translation>
+    </string>
+    <string>
+      <source>-- All instances --</source>
+      <translation>-- Todas as instâncias --</translation>
+    </string>
+    <string>
+      <source>Translated</source>
+      <translation>Traduzidos</translation>
+    </string>
+    <string>
+      <source>Not translated</source>
+      <translation>Não traduzidos</translation>
+    </string>
+    <string>
+      <source>Validated translation</source>
+      <translation>Tradução validada</translation>
+    </string>
+    <string>
+      <source>Partial translation</source>
+      <translation>Tradução parcial</translation>
+    </string>
+    <string>
+      <source>Different strings</source>
+      <translation>Textos diferentes</translation>
+    </string>
+    <string>
+      <source>Search...</source>
+      <translation>Buscar...</translation>
+    </string>
+  </context>
+  <context name="ImportDialog">
+    <string>
+      <source>Import translate</source>
+      <translation>Importar tradução</translation>
+    </string>
+    <string>
+      <source>Overwrite</source>
+      <translation>Sobrescrever</translation>
+    </string>
+    <string>
+      <source>Everything</source>
+      <translation>Tudo</translation>
+    </string>
+    <string>
+      <source>Everything but already validated strings</source>
+      <translation>Tudo, exceto textos já validados</translation>
+    </string>
+    <string>
+      <source>Everything but already validated and partial strings</source>
+      <translation>Tudo, exceto textos já validados e parciais</translation>
+    </string>
+    <string>
+      <source>Partial strings</source>
+      <translation>Textos parciais</translation>
+    </string>
+    <string>
+      <source>Selection only</source>
+      <translation>Somente a seleção</translation>
+    </string>
+    <string>
+      <source>Replace existing translation</source>
+      <translation>Substituir a tradução existente</translation>
+    </string>
+    <string>
+      <source>Import</source>
+      <translation>Importar</translation>
+    </string>
+    <string>
+      <source>Cancel</source>
+      <translation>Cancelar</translation>
+    </string>
+  </context>
+  <context name="TranslateDialog">
+    <string>
+      <source>Translate</source>
+      <translation>Traduzir</translation>
+    </string>
+    <string>
+      <source>Cancel</source>
+      <translation>Cancelar</translation>
+    </string>
+    <string>
+      <source>Batch translate</source>
+      <translation>Tradução em lote</translation>
+    </string>
+    <string>
+      <source>Log</source>
+      <translation>Registro</translation>
+    </string>
+    <string>
+      <source>Line-by-line translation</source>
+      <translation>Tradução linha a linha</translation>
+    </string>
+    <string>
+      <source>Multiline translation</source>
+      <translation>Tradução de várias linhas</translation>
+    </string>
+    <string>
+      <source>Slow but more accurate translation.</source>
+      <translation>Tradução mais lenta, porém mais precisa.</translation>
+    </string>
+    <string>
+      <source>A faster, but perhaps less accurate translation. It is recommended to use it together with DeepL, because when using Google, some strings may not be translated.</source>
+      <translation>Tradução mais rápida, porém possivelmente menos precisa. Recomenda-se usá-la junto com o DeepL, pois com o Google alguns textos podem não ser traduzidos.</translation>
+    </string>
+    <string>
+      <source>Some lines could not be translated.</source>
+      <translation>Algumas linhas não puderam ser traduzidas.</translation>
+    </string>
+    <string>
+      <source>Stop translate</source>
+      <translation>Parar a tradução</translation>
+    </string>
+  </context>
+  <context name="TextEditor">
+    <string>
+      <source>Undo</source>
+      <translation>Desfazer</translation>
+    </string>
+    <string>
+      <source>Redo</source>
+      <translation>Refazer</translation>
+    </string>
+    <string>
+      <source>Cut</source>
+      <translation>Recortar</translation>
+    </string>
+    <string>
+      <source>Copy</source>
+      <translation>Copiar</translation>
+    </string>
+    <string>
+      <source>Paste</source>
+      <translation>Colar</translation>
+    </string>
+    <string>
+      <source>Select All</source>
+      <translation>Selecionar tudo</translation>
+    </string>
+  </context>
+</ts>

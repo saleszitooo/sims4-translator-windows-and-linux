@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes
+.env
+.venv
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Build
+build/
+dist/
+build.sh
+*.spec
+.pytest_cache/
+*.AppImage
+
+# Dados do usuário (no Linux ficam em ~/.config e ~/.local/share; aqui só no modo portátil)
+prefs/config.xml
+dictionary/
+portable
+portable.txt
+
+*.dct
+*.svg
+# as fontes embutidas (Roboto / JetBrains Mono) fazem parte do projeto
+!resources/fonts/*.ttf

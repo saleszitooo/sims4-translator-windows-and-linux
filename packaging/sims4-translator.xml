@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-sims4-package">
+    <comment>The Sims 4 package</comment>
+    <comment xml:lang="pt_BR">Pacote do The Sims 4</comment>
+    <magic priority="60"><match type="string" offset="0" value="DBPF"/></magic>
+    <glob pattern="*.package"/>
+  </mime-type>
+</mime-info>
