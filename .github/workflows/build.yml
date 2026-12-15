@@ -1,0 +1,106 @@
+name: Testes e build do Windows e Linux
+
+on:
+  push:
+    branches: ['**']
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    env:
+      QT_QPA_PLATFORM: offscreen
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Bibliotecas do Qt no Linux
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libegl1 libgl1 libxkbcommon0 libfontconfig1 libdbus-1-3
+      - run: pip install -r requirements.txt pytest
+      - run: python -m pytest -v
+
+  windows:
+    needs: test
+    runs-on: windows-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt "pyinstaller>=6.6,<7"
+      - run: python tools/build_windows.py
+      - name: Teste do .exe (abre a janela com um pacote e fecha)
+        timeout-minutes: 3
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: |
+          python tools/make_sample.py sample.package
+          $exe = "dist\TheSims4Translator\TheSims4Translator.exe"
+          $p = Start-Process $exe -ArgumentList '--smoke-test', 'sample.package' -Wait -PassThru
+          if ($p.ExitCode -ne 0) { Write-Error "O .exe falhou (código $($p.ExitCode))"; exit 1 }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: TheSims4Translator-windows-x64
+          path: dist/TheSims4Translator-windows-x64.zip
+      - name: Publicar na release (só em tags v*)
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view $env:GITHUB_REF_NAME 2>$null
+          if ($LASTEXITCODE -ne 0) { gh release create $env:GITHUB_REF_NAME --generate-notes }
+          gh release upload $env:GITHUB_REF_NAME dist\TheSims4Translator-windows-x64.zip --clobber
+
+  appimage:
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Bibliotecas do Qt e do FUSE (appimagetool precisa do FUSE)
+        run: sudo apt-get update && sudo apt-get install -y libegl1 libgl1 libxkbcommon0 libfontconfig1 libdbus-1-3 libfuse2
+      - run: pip install -r requirements.txt "pyinstaller>=6.6,<7"
+      - run: python tools/build_appimage.py
+      - name: Teste do AppImage (abre a janela com um pacote e fecha)
+        timeout-minutes: 3
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: |
+          python tools/make_sample.py sample.package
+          dist/The_Sims_4_Translator-x86_64.AppImage --appimage-extract-and-run --smoke-test sample.package
+      - uses: actions/upload-artifact@v4
+        with:
+          name: The_Sims_4_Translator-x86_64.AppImage
+          path: dist/The_Sims_4_Translator-x86_64.AppImage
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ts4transcrypt-linux-x86_64
+          path: dist/ts4transcrypt-linux-x86_64.tar.gz
+      - name: Publicar na release (só em tags v*)
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 || gh release create "$GITHUB_REF_NAME" --generate-notes
+          gh release upload "$GITHUB_REF_NAME" dist/The_Sims_4_Translator-x86_64.AppImage --clobber
+          gh release upload "$GITHUB_REF_NAME" dist/ts4transcrypt-linux-x86_64.tar.gz --clobber

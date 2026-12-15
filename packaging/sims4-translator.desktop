@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=The Sims 4 Translator
+GenericName=Tradutor de mods do The Sims 4
+GenericName[en]=The Sims 4 mod translator
+Comment=Traduza mods (.package) do The Sims 4
+Comment[en]=Translate The Sims 4 mods (.package)
+Exec=sims4-translator %F
+Icon=sims4-translator
+Terminal=false
+Categories=Utility;Game;Qt;
+MimeType=application/x-sims4-package;
+Keywords=sims;sims4;mod;translator;traducao;package;stbl;
+StartupWMClass=sims4-translator
