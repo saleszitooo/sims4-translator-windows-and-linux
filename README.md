@@ -35,9 +35,9 @@ One code base: the features of the original 1.4, plus a reformulated **Horizon S
   whose variables changed anyway is marked *work in progress* so you can check it.
 - Select several lines and press `Ctrl+T` to translate just those.
 
-**Automatic Updates (`utils/updater.py`)**
+**Automatic Updates**
 - Checks GitHub Releases (`GITHUB_REPO` in [`utils/constants.py`](utils/constants.py)) automatically on startup (configurable in *Options*) or manually via *Tools → Updates* / header update icon.
-- One-click download & install inside the app for **Linux AppImage**, **Linux portable `.zip`** and **Windows `.zip`** builds. See [`CONTROLE_DE_VERSAO.txt`](CONTROLE_DE_VERSAO.txt) for version/release details.
+- One-click download & install inside the app for **Linux AppImage**, **Linux portable `.zip`** and **Windows `.zip`** builds
 
 **Dictionaries**
 - Translations are saved in dictionaries and reused when new versions of a mod come out.
